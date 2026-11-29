@@ -151,3 +151,23 @@ form button:hover {
     max-width: 600px;
     margin-bottom: 10px;
 }
+
+/* ── Mensagem de erro do formulário ── */
+.form-erro {
+  display: none;
+  background-color: #fff3cd;
+  color: #7a4f00;
+  border: 1px solid #ffc107;
+  border-radius: 5px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Botão desabilitado durante envio / rate limit */
+form button:disabled {
+  background-color: #6c8db5;
+  cursor: not-allowed;
+  opacity: 0.75;
+}

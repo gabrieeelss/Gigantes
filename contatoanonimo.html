@@ -90,21 +90,22 @@
 
               <select name="tipo-mensagem" id="opcoes">
                 <option value="">Selecione uma Opção</option>
-                <option value="denuncias">Denuncias</option>
-                <option value="sujestao">Sujestão</option>
+                <option value="denuncias">Denúncias</option>
+                <option value="sujestao">Sugestão</option>
                 <option value="reclamacao">Reclamação</option>
                 <option value="outros">Outros</option>
               </select>
               <textarea name="mensagem" rows="8" placeholder="Digite sua mensagem" required></textarea>
 
+              <!-- Honeypot: campo invisível para enganar bots (NÃO remova) -->
+              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
               <input type="hidden" name="_captcha" value="true">
+              <input type="hidden" name="_subject" value="[Site AECS Gigantes] Nova mensagem anônima">
+              <input type="hidden" name="_next" value="https://aecsgigantes.org.br/contatoanonimo.html">
 
-              <input type="hidden" name="_next" value="">
-
-              <input type="hidden" name="_autoresponse"
-                value="Olá! Nós do GIGANTES Agradecemos o seu contato. Sua mensagem foi recebida com sucesso e entraremos em contato em breve.">
-
-              <button type="submit">Enviar Mensagem</button>
+              <div id="erro-formulario" class="form-erro" role="alert" aria-live="polite"></div>
+              <button type="submit" id="btn-enviar">Enviar Mensagem</button>
             </form>
 
 
