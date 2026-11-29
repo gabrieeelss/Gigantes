@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   const arquivosAtasEstatuto = [
+    { nome: "Edital de Convocação Eleição 2026", arquivo: "Edital-de-convocacao-eleicao-2026.PDF" },
     { nome: "Ata de Fundação 31/12/2012", arquivo: "ATA-FUNDACAO-31-12-2012.pdf" },
     { nome: "Estatuto Social Atual", arquivo: "ESTATUTO-E-ATA-19-12-2019.pdf" },
     { nome: "Ata Eleição da Diretoria e Conselheiros 14/11/2022", arquivo: "Ata-eleicao-14-11-2022.pdf" },
